@@ -1,0 +1,9 @@
+source-assets/
+audit/
+node_modules/
+.next/
+out/
+.vercel/
+.env*
+!.env.example
+*.log
